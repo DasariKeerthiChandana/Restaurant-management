@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>restaurant web</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!-- Login Modal -->
+    <div
+      id="loginModal"
+      style="
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        z-index: 9999;
+      "
+    >
+      <div
+        style="
+          background: #f9f9f9;
+          padding: 30px;
+          border-radius: 10px;
+          box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+          text-align: center;
+        "
+      >
+        <h2>Login Page</h2>
+        <form id="loginForm">
+          <input
+            type="email"
+            id="email"
+            placeholder="Enter Gmail"
+            required
+            style="margin: 10px 0; padding: 8px; width: 100%"
+          />
+          <input
+            type="password"
+            id="password"
+            placeholder="Enter 6-digit password"
+            required
+            style="margin: 10px 0; padding: 8px; width: 100%"
+          />
+          <button
+            type="submit"
+            class="btn btn1"
+            style="margin-top: 10px; padding: 8px 20px"
+          >
+            Login
+          </button>
+        </form>
+        <p
+          id="errorMsg"
+          style="color: red; font-size: 14px; display: none; margin-top: 10px"
+        >
+          Invalid email or password
+        </p>
+      </div>
+    </div>
+
+    <header id="home">
+      <nav class="navbar">
+        <div class="logo">
+          <img src="log.png" alt="" />
+          <span data-key="brand">food in</span>
+        </div>
+
+        <select id="languageSelect">
+          <option value="en">English</option>
+          <option value="hi">हिंदी</option>
+          <option value="te">తెలుగు</option>
+        </select>
+
+        <ul class="nav_items" id="nav_links">
+          <div class="item">
+            <li><a href="#home" data-key="home">HOME</a></li>
+            <li><a href="#services" data-key="services">SERVICES</a></li>
+            <li><a href="#menu" data-key="menu">MENU</a></li>
+            <li><a href="#about" data-key="about">ABOUT</a></li>
+            <li><a href="#contact" data-key="contact">CONTACT</a></li>
+          </div>
+
+          <div>
+            <a href="#menu"
+              ><button class="btn" data-key="explore">explore</button></a
+            >
+          </div>
+        </ul>
+
+        <div class="nav_menu" id="menu_btn">
+          <i class="ri-menu-line"></i>
+        </div>
+      </nav>
+
+      <section class="main">
+        <h2 class="heading_1" data-key="welcome">welcome to food restaurant</h2>
+        <h1 class="heading" data-key="enjoy">enjoy our <br />delicious meal</h1>
+        <div class="main_btn">
+          <a href="#menu"
+            ><button class="btn btn1" data-key="explore_more">
+              explore more
+            </button></a
+          >
+          <button class="btn btn2">
+            <i class="ri-play-circle-line"></i>
+            <span data-key="watch">watch video</span>
+          </button>
+        </div>
+      </section>
+    </header>
+
+    <!-- services -->
+    <section class="sec services" id="services">
+      <div class="head">
+        <h3 class="heading_1" data-key="our_services">our services</h3>
+        <h1 class="heading" data-key="best_quality">
+          best <span>quality food</span> <br />order now
+        </h1>
+      </div>
+
+      <div class="boxes">
+        <div class="box">
+          <img src="pic1.png" alt="" />
+          <h4 data-key="easy_order">easy to order</h4>
+          <p data-key="easy_order_desc">
+            you only need a few steps in ordering food
+          </p>
+        </div>
+        <div class="box">
+          <img src="pic2.png" alt="" />
+          <h4 data-key="fast_delivery">fastest delivery</h4>
+          <p data-key="fast_delivery_desc">
+            delivery that is always ontime even faster
+          </p>
+        </div>
+        <div class="box">
+          <img src="pic3.png" alt="" />
+          <h4 data-key="good_quality">good quality</h4>
+          <p data-key="good_quality_desc">
+            not only fast for us quality is also number one
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- menu -->
+    <section class="sec menu" id="menu">
+      <div class="head">
+        <h3 class="heading_1" data-key="our_menu">Our Menu</h3>
+        <h1 class="heading" data-key="choose_varieties">
+          Choose from <span>varieties</span> of food
+        </h1>
+      </div>
+
+      <div class="menu_container">
+        <!-- Starters -->
+        <div class="menu_category">
+          <h2 class="menu_title" data-key="starters">Starters</h2>
+          <div class="menu_items">
+            <div class="menu_item">
+              <img src="starter1.jpg" alt="Spring Rolls" />
+              <div>
+                <h4 data-key="spring_rolls">Spring Rolls</h4>
+                <p data-key="spring_rolls_desc">Crispy rolls with veggies</p>
+              </div>
+              <span class="price">₹120</span>
+            </div>
+            <div class="menu_item">
+              <img src="starter2.jpg" alt="Paneer Tikka" />
+              <div>
+                <h4 data-key="paneer_tikka">Paneer Tikka</h4>
+                <p data-key="paneer_tikka_desc">Spiced cottage cheese cubes</p>
+              </div>
+              <span class="price">₹180</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Main Course -->
+        <div class="menu_category">
+          <h2 class="menu_title" data-key="main_course">Main Course</h2>
+          <div class="menu_items">
+            <div class="menu_item">
+              <img src="main1.jpg" alt="Veg Biryani" />
+              <div>
+                <h4 data-key="veg_biryani">Veg Biryani</h4>
+                <p data-key="veg_biryani_desc">
+                  Fragrant rice with spices & veggies
+                </p>
+              </div>
+              <span class="price">₹250</span>
+            </div>
+            <div class="menu_item">
+              <img src="main2.jpg" alt="Butter Chicken" />
+              <div>
+                <h4 data-key="butter_chicken">Butter Chicken</h4>
+                <p data-key="butter_chicken_desc">
+                  Rich and creamy tomato gravy
+                </p>
+              </div>
+              <span class="price">₹320</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Desserts -->
+        <div class="menu_category">
+          <h2 class="menu_title" data-key="desserts">Desserts</h2>
+          <div class="menu_items">
+            <div class="menu_item">
+              <img src="dessert1.jpeg" alt="Gulab Jamun" />
+              <div>
+                <h4 data-key="gulab_jamun">Gulab Jamun</h4>
+                <p data-key="gulab_jamun_desc">Soft milk balls in syrup</p>
+              </div>
+              <span class="price">₹100</span>
+            </div>
+            <div class="menu_item">
+              <img src="dessert2.jpg" alt="Ice Cream" />
+              <div>
+                <h4 data-key="ice_cream">Vanilla Ice Cream</h4>
+                <p data-key="ice_cream_desc">Served with chocolate sauce</p>
+              </div>
+              <span class="price">₹80</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Beverages -->
+        <div class="menu_category">
+          <h2 class="menu_title" data-key="beverages">Beverages</h2>
+          <div class="menu_items">
+            <div class="menu_item">
+              <img src="drink1.jpg" alt="Cold Coffee" />
+              <div>
+                <h4 data-key="cold_coffee">Cold Coffee</h4>
+                <p data-key="cold_coffee_desc">Refreshing chilled coffee</p>
+              </div>
+              <span class="price">₹90</span>
+            </div>
+            <div class="menu_item">
+              <img src="drink2.jpg" alt="Lemon Soda" />
+              <div>
+                <h4 data-key="lemon_soda">Lemon Soda</h4>
+                <p data-key="lemon_soda_desc">Fresh & fizzy lemonade</p>
+              </div>
+              <span class="price">₹70</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <center>
+        <div class="menu_more">
+          <button
+            class="btn btn1"
+            onclick="showMore('starters')"
+            data-key="many_more"
+          >
+            Many More....
+          </button>
+        </div>
+      </center>
+    </section>
+
+    <!-- about -->
+    <section class="sec about" id="about">
+      <div class="head about_heading">
+        <h3 class="heading_1" data-key="about_us">about us</h3>
+        <h1 class="heading" data-key="customer_say">
+          what <span>our customer</span> <br />say about us
+        </h1>
+        <p class="para" data-key="about_para">
+          Our customers love our quick service, fresh ingredients, and delicious
+          meals. We aim to bring happiness to every table with every order.
+        </p>
+      </div>
+
+      <div class="about_box">
+        <div class="box1">
+          <img src="pic4.jpg" alt="" />
+          <div class="box1_text">
+            <p class="para1" data-key="about1">
+              "The food quality is amazing and the delivery is super fast!"
+            </p>
+            <button class="btn btn1" data-key="explore_more">
+              explore more
+            </button>
+          </div>
+        </div>
+        <div class="box1">
+          <img src="pic5.jpg" alt="" />
+          <div class="box1_text">
+            <p class="para1" data-key="about2">
+              "I love the variety of dishes and the taste is always perfect."
+            </p>
+            <button class="btn btn1" data-key="explore_more">
+              explore more
+            </button>
+          </div>
+        </div>
+        <div class="box1">
+          <img src="pic6.jpg" alt="" />
+          <div class="box1_text">
+            <p class="para1" data-key="about3">
+              "Excellent customer service and easy ordering process!"
+            </p>
+            <button class="btn btn1" data-key="explore_more">
+              explore more
+            </button>
+          </div>
+        </div>
+        <div class="box1">
+          <img src="pic7.jpg" alt="" />
+          <div class="box1_text">
+            <p class="para1" data-key="about4">
+              "Highly recommend for anyone who loves fresh and tasty food."
+            </p>
+            <button class="btn btn1" data-key="explore_more">
+              explore more
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- contact -->
+    <section class="sec contact" id="contact">
+      <div class="contact_box">
+        <div class="left_box">
+          <h2 class="heading_1" data-key="enjoy_food">Enjoy the Food</h2>
+          <h1 class="heading" data-key="get_started">
+            Get started with food in today!
+          </h1>
+          <p class="para1" data-key="join_customers">
+            Join thousands of happy customers who enjoy freshly prepared meals,
+            quick delivery, and great taste. Order your favorite dishes now!
+          </p>
+        </div>
+        <div class="right_box">
+          <img src="right.png" alt="" />
+        </div>
+      </div>
+    </section>
+
+    <!-- footer -->
+    <footer>
+      <div class="sec footer_container">
+        <div class="footer_col">
+          <div class="footer_logo logo">
+            <img src="log.png" alt="" />
+            <span data-key="brand">food in</span>
+          </div>
+          <p class="footer_text" data-key="footer_text">
+            our job is to fill your tummy with delicious food and with fast and
+            free delivery time.
+          </p>
+          <ul class="footer_socials">
+            <li>
+              <a href="#"><i class="ri-instagram-fill"></i></a>
+            </li>
+            <li>
+              <a href="#"><i class="ri-facebook-fill"></i></a>
+            </li>
+            <li>
+              <a href="#"><i class="ri-twitter-fill"></i></a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer_col">
+          <h4 data-key="footer_about">about</h4>
+          <ul class="footer_links">
+            <li><a href="#" data-key="about_us">about us</a></li>
+            <li><a href="#" data-key="features">features</a></li>
+            <li><a href="#" data-key="news">news</a></li>
+            <li><a href="#" data-key="menu">menu</a></li>
+          </ul>
+        </div>
+
+        <div class="footer_col">
+          <h4 data-key="company">company</h4>
+          <ul class="footer_links">
+            <li><a href="#" data-key="my_food_in">my food in</a></li>
+            <li><a href="#" data-key="partner">partner</a></li>
+            <li><a href="#" data-key="faq">FAQ</a></li>
+            <li><a href="#" data-key="blog">blog</a></li>
+          </ul>
+        </div>
+
+        <div class="footer_col">
+          <h4 data-key="support">support</h4>
+          <ul class="footer_links">
+            <li><a href="#" data-key="account">account</a></li>
+            <li><a href="#" data-key="support_center">support center</a></li>
+            <li><a href="#" data-key="feedback">feedback</a></li>
+            <li><a href="#" data-key="contact_us">contact us</a></li>
+            <li><a href="#" data-key="accessibility">accessibility</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer_bar" data-key="copyright">
+        copyright @ 2025.All right reserved.
+      </div>
+    </footer>
+
+    <span class="top" id="to-top"><i class="ri-arrow-up-circle-line"></i></span>
+    <script src="script.js"></script>
+  </body>
+</html>
